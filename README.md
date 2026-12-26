@@ -332,16 +332,19 @@ By reducing unnecessary intermediaries, FarmDirect aims to improve farmers' earn
 **FarmDirect – From Farm to Home, Fresh and Direct! **
 
 ---
-## Farmer View 
+
+# Farmer View 
 <img width="694" height="616" alt="{5B30FFF2-5C14-424B-A6B6-05F72639DEB8}" src="https://github.com/user-attachments/assets/5d2e0560-d2d5-4787-81d6-192544496418" />
 <img width="697" height="444" alt="{1F60D8E8-E820-4270-BA51-78945D609053}" src="https://github.com/user-attachments/assets/974a1faf-a5a9-44f8-908d-037174eb3a53" />
 <img width="675" height="427" alt="{A1D686A5-8BAE-4D6E-B573-1EC1A6095659}" src="https://github.com/user-attachments/assets/d64c1dfa-4718-4744-acb5-feec6a0eb34e" />
 
-## Buyer View 
+
+# Buyer View 
 <img width="1133" height="632" alt="{045374A8-5CBB-4E47-9D3E-48C4999E52FD}" src="https://github.com/user-attachments/assets/706bcf81-a812-4f53-a424-9a5c298339e6" />
 <img width="720" height="624" alt="{20AB90F8-DFC6-41D7-BBCE-D348F7037595}" src="https://github.com/user-attachments/assets/1a98cef9-d45b-455b-9135-e46e8973206a" />
 
-## Deliver View 
+
+# Deliver View 
 <img width="1126" height="522" alt="{F72B9E0E-0FCE-479E-91C6-EC1E861F9A73}" src="https://github.com/user-attachments/assets/d6124828-87e3-490e-8a16-c578c5149438" />
 
 
